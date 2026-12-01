@@ -117,9 +117,9 @@ If a user gives you this README and asks you to install the skill, do this:
    claude plugin marketplace add lukeware-hub/git-cleanup-main
    claude plugin install git-cleanup-main@git-cleanup-main
    ```
-   If the marketplace is already added, run `claude plugin marketplace update git-cleanup-main` instead of the first command.
-3. Confirm: `claude plugin list` must show `git-cleanup-main@git-cleanup-main`.
-4. Look for an old manual copy at `~/.claude/skills/git-cleanup-main` (Windows: `%USERPROFILE%\.claude\skills\git-cleanup-main`). If it exists, show the user what is inside and ask before deleting it, because two copies of the same skill confuse the session.
+   If `claude plugin marketplace list` already shows `git-cleanup-main`, run `claude plugin marketplace update git-cleanup-main` instead of the first command.
+3. Confirm: `claude plugin list` must show `git-cleanup-main@git-cleanup-main` with status enabled.
+4. Look for an old manual copy at `~/.claude/skills/git-cleanup-main` (Windows: `%USERPROFILE%\.claude\skills\git-cleanup-main`). It may be an older skill with the same name and different rules (for example one that keeps unmerged branches locally instead of saving them on the remote). If it exists, show the user what is inside and ask before deleting it: with both loaded, either one may answer a request.
 5. Tell the user to restart Claude Code or open a new session, then use it as shown in "Usage".
 
 If the `claude plugin` command is not available, use "Option 2: manual copy" above.
