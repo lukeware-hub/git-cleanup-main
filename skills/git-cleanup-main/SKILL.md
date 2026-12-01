@@ -13,7 +13,10 @@ description: Use when the user asks to clean up the local git repository, delete
 - Delete a local item only after its work is in `main`, or its backup push is confirmed with `git ls-remote`, or the user approved discarding it by name.
 - If anything cannot be saved (no push access, push failed), keep it locally and report it. Do not force the end state.
 - Run git commands in Bash (Git Bash on Windows). In PowerShell, `stash@{0}` must be quoted.
-- Talk to the user in the session's language. Ask with AskUserQuestion: multiple choice, the recommended option first with "(Recommended)" and a one-line reason in plain words.
+- Talk to the user in the session's language.
+- Every question uses AskUserQuestion, multiple choice, 2 to 4 options. Each option is short, plain and about this repository: name the branch, worktree, tag or stash it concerns, never a generic phrase.
+- The first option is always the recommended one: its label ends with "(Recommended)" and its description gives the reason in one plain sentence.
+- Before asking, read what is missing: the inventory output, the repository state and the project's code or docs. Ask only if real doubt remains after that.
 
 ## 1. Inventory (read-only)
 

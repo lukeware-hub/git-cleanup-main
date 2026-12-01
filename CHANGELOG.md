@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.0.1 - 2026-12-01
+
+**Changed**
+- Every question is multiple choice with clear options about the repository in use; the first option is always the recommended one, with its reason in plain words.
+- Before asking, the skill reads the inventory, the repository state and the project's code or docs, and asks only if real doubt remains.
+
 ## 1.0.0 - 2026-12-01
 
 First public version.
