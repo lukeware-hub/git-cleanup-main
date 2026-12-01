@@ -1,0 +1,19 @@
+# Changelog
+
+## 1.0.0 - 2026-12-01
+
+First public version.
+
+**New**
+- Cleans the whole local repository down to an up-to-date `main`: local branches, local tags, worktrees and stashes.
+- Every item with work not in `main` is saved as a remote branch after your approval, with a name you choose.
+- Optional join of all saved work into one remote branch, with conflicts solved and explained.
+- Read-only inventory script (`scripts/inventory.sh`) that also recognizes squash merges and cherry-picks.
+- Plain final summary: saved, joined, deleted, discarded, pending.
+
+**Safety**
+- Remote branches and remote tags are never deleted.
+- No force push, no `reset --hard`, no `git clean -fdx`.
+- Each backup push is confirmed with `git ls-remote` before the local copy is deleted.
+- Ignored files such as `.env` are never pushed; they are listed and deleted only with your approval.
+- A stash is saved as a normal commit, so its new files are not lost.

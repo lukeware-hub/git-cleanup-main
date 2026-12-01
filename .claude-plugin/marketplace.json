@@ -1,0 +1,5 @@
+{
+  "name": "git-cleanup-main",
+  "owner": { "name": "lukeware-hub" },
+  "plugins": [{ "name": "git-cleanup-main", "source": "./" }]
+}
