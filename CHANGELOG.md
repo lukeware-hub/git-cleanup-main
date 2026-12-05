@@ -1,5 +1,11 @@
 # Changelog
 
+## 1.1.0 - 2026-12-04
+
+**Changed**
+- Renamed to `skill-git-cleanup-main` (repo, marketplace and plugin). Install with `claude plugin install skill-git-cleanup-main@skill-git-cleanup-main`.
+- README rewritten (EN and pt-BR).
+
 ## 1.0.1 - 2026-12-01
 
 **Changed**
